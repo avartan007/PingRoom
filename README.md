@@ -1,6 +1,6 @@
-# Connectly
+# PingRoom
 
-Connectly is a simple video-calling app with meeting rooms, chat, screen sharing, and meeting history.
+PingRoom is a simple video-calling app with meeting rooms, chat, screen sharing, and meeting history.
 
 ## Run locally
 

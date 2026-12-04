@@ -1,0 +1,4 @@
+* text=auto eol=lf
+package-lock.json linguist-generated=true
+*.min.js linguist-vendored
+*.min.css linguist-vendored
