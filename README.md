@@ -40,3 +40,7 @@ FRONTEND_URL=http://localhost:5173
 - Set `MONGODB_URI` and `FRONTEND_URL` on Render.
 
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for the full deployment checklist.
+
+## Non-Commercial & Privacy Notice
+
+This is a free, non-commercial educational/portfolio project provided **as-is** under the MIT License. No third-party analytics, ad pixels, or tracking SDKs are included. For privacy, data-erasure (India DPDP), or copyright/takedown requests, please open an issue on this repository or refer to `SECURITY.md`.

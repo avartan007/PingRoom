@@ -1,6 +1,9 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "id": "/",
+  "short_name": "PingRoom",
+  "name": "PingRoom — Real-Time Video & Chat Rooms",
+  "lang": "en",
+  "scope": "/",
   "icons": [
     {
       "src": "favicon.ico",
@@ -18,7 +21,7 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
+  "start_url": "/",
   "display": "standalone",
   "theme_color": "#000000",
   "background_color": "#ffffff"
